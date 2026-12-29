@@ -132,7 +132,7 @@ jobs:
           key: xcode-${{ steps.xcode.outputs.build }}-${{ hashFiles('apps/mobile/src-tauri/plugins/tauri-plugin-ieum-mobile/voice_libraries.rs') }}
           cache-bin: false
           # another branch could not read it, and the repository has 10 GB for all caches
-          save-if: ${{ github.ref == 'refs/heads/main' }}
+          save-if: true
           workspaces: |
             apps/mobile/src-tauri
             apps/mobile/src-tauri/src/sheets/engine-lib -> ../../../target-sheets
